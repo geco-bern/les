@@ -14,6 +14,7 @@ create_map_byvar <- function(path,
 ){
   
   source(here::here("R/global_map_style.R"))
+  
   # Select by NetCDF variable name; terra reads coordinate order directly.
   rasta <- terra::rast(path)[[varnam]]
   rasta_lo <- if (do_aggregate) terra::aggregate(rasta, fact = fact, fun = "mean") else rasta

@@ -7,3 +7,29 @@
 /.quarto/
 _book/
 /_site/
+
+# Documents and presentations
+*.[dD][oO][cC][xX]
+*.key
+*.[xX][lL][sS]
+*.[xX][lL][sS][xX]
+
+# Data, archives, and partial downloads
+*.gz
+*.nc
+*.nc.invalid-part
+*.npz
+*.rda
+*.rdb
+*.rds
+*.rdx
+*.zip
+
+# Compiled libraries and application caches
+*.kv
+*.kv-shm
+*.kv-wal
+*.snapshot
+*.so
+.DS_Store
+deno-kv-file
