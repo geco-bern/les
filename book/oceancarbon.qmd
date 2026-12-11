@@ -90,11 +90,11 @@ Carbonate chemistry is a major driver of carbon storage in the ocean and the dom
 knitr::include_graphics("images/ocean_carbonate_chemistry.png")
 ```
 
-Firstly, gaseous CO~2~ in the atmosphere can dissolve into seawater. This process is driven by the equilibrium states of gaseous CO~2~ and dissolved CO~2~ concentration in sea water. The equilibrium of gaseous CO~2~ in the atmosphere and dissolved CO~2~ in seawater is dictated by Henry’s law: 
+Firstly, gaseous CO~2~ in the atmosphere can dissolve into seawater. This process is driven by the equilibrium states of gaseous CO~2~ and dissolved CO~2~ concentration in sea water. The equilibrium of gaseous CO~2~ in the atmosphere ($pCO_{2}$) and dissolved CO~2~ in seawater ($CO_{2,aq}$) is dictated by Henry’s law: 
 
 $$
 \begin{align}
-\frac{CO_{2,(aq)}}{pCO_{2}} \Leftrightarrow K_{H} 
+\frac{CO_{2,aq}}{pCO_{2}} \Leftrightarrow K_{H} 
 \end{align}
 $$ {#eq-henry_law}
 
@@ -116,7 +116,7 @@ While the first reaction is instanteneous, the equilibrium of the second reactio
 
 $$
 \begin{align}
-pK_{1} =  \frac{[HCO_{3}^{-}] * [H^{+}]}{CO_{3}^{-2}]} = 3
+pK_{1} =  \frac{[HCO_{3}^{-}]  [H^{+}]}{[CO_{3}^{-2}]} = 3
 \end{align}
 $$ {#eq-hco3}
 
@@ -134,7 +134,7 @@ With the equilibrium of the reaction given by:
 
 $$
 \begin{align}
-pK_{2} =  \frac{[CO_{3}^{2-}] * [H^{+}]}{HCO_{3}^{-}]} = 10.3
+pK_{2} =  \frac{[CO_{3}^{2-}] [H^{+}]}{[HCO_{3}^{-}]} = 10.3
 \end{align}
 $$ {#eq-eq_co3}
 
@@ -194,7 +194,7 @@ knitr::include_graphics("images/ocean_spatial_sink.png")
 
 1. Compute wind stress for different wind speeds of 0,5,10,15,25,30 m s^-1^ with the following equation:
 $$
-τ = ρ * C_{d} * W 
+τ = ρ \; C_{d} \; W 
 $$
 
      with density of air = 1.3 kg m^-3^ 
@@ -212,7 +212,7 @@ $$
 4. What is the concentration of DIC (in [mol kg^-1^]) dissolved in the surface ocean in mol kg^−1^ (assuming full carbonate chemistry, and neglecting biological fluxes), assuming an equilibrium state, pCO~2~ = 278 10^-6^ atm and a pH of 8.1. To do this, we can combine equations @eq-hco3) and @eq-eq_co3):
 
 $$
-DIC = K~H~ * pCO~2~ * (1 + \frac{K_{1}}{[H]^{2}} + \frac{K_{1}K_{2}}{[H^{+}]^{2}})
+\text{DIC} = K\; H\; p\text{CO}_{2} \left(1 + \frac{K_{1}}{[H]^{2}} + \frac{K_{1}K_{2}}{[H^{+}]^{2}} \right)
 $$
 
 with K~1~ = 10^-3.7^ and K~2~ = 10^-8.9^
